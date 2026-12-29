@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="Pixel night scene: Frank codes at a desk under the stars while Comi, a small dog, sits beside him and says 'Woof! Pushed.' Text: Hi, I'm Frank. Rust, TypeScript, Python, Go, C#. AI, blockchain and cloud. Now building Comi, a smart dog.">
+  <img src="assets/hero.png" width="100%" alt="Pixel night scene: 0xTourist codes at a desk under the stars while Comi, a small dog, sits beside them and says 'Woof! Pushed.' Text: Hi, I'm 0xTourist. Rust, TypeScript, Python, Go, C#. AI, blockchain and cloud. Now building Comi, a smart dog.">
 </p>
 
 <table>
