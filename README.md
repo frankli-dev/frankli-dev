@@ -25,7 +25,7 @@
 ## ⚔️ Inventory
 
 <p align="center">
-  <img src="assets/inventory.png" width="100%" alt="Languages and frameworks: Rust, JavaScript, TypeScript, Python, C#, Go, React, Angular, Next.js, Node.js, Tauri, Tailwind, TensorFlow, PyTorch, scikit-learn. AI and data: RAG, semantic search, LangGraph, LangChain, vector search, data pipelines, embeddings, vectorization, telemetry, guardrails. Blockchain: smart contracts, Solana, Ethereum, Polkadot. Data and search: PostgreSQL, MySQL, MongoDB, Elasticsearch, Redis. Cloud and delivery: AWS, GCP, Azure, Docker, Kubernetes, CI/CD.">
+  <img src="assets/skills.png" width="100%" alt="Languages and frameworks: Rust, JavaScript, TypeScript, Python, C#, Go, React, Angular, Next.js, Node.js, Tauri, Tailwind, TensorFlow, PyTorch, scikit-learn. AI and data: RAG, semantic search, LangGraph, LangChain, vector search, data pipelines, embeddings, vectorization, telemetry, guardrails. Blockchain: smart contracts, Solana, Ethereum, Polkadot. Data and search: PostgreSQL, MySQL, MongoDB, Elasticsearch, Redis. Cloud and delivery: AWS, GCP, Azure, Docker, Kubernetes, CI/CD.">
 </p>
 
 <details>
