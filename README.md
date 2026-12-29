@@ -6,7 +6,7 @@
   <tr>
     <td width="58%" valign="top">
       <h3><img src="assets/comi.svg" width="24" height="24" align="top" alt="Comi logo"> Now building · Comi</h3>
-      <p><b>Comi, your smart dog for developers.</b><br>🏠 Local-first · 🔐 Encrypted · 🤖 Local AI<br>Windows, free for now.</p>
+      <p><b>Your smart dog for the working day.</b> The all-in-one place for a developer's day on Windows: it counts your time by project, writes the daily summary with an AI that runs on your PC, and keeps keys, servers and people in one encrypted folder. Local-first, nothing in the cloud.</p>
       <p><a href="https://frankli-dev.github.io/comi-ai/">🌐 Website</a> &nbsp;·&nbsp; <a href="https://github.com/frankli-dev/comi-ai/releases/latest">⬇️ Download</a> &nbsp;·&nbsp; <a href="https://github.com/frankli-dev/comi-ai">📦 Repo</a></p>
       <p><sub>Rust · Tauri · React · TypeScript · SQLite · local AI</sub></p>
     </td>
